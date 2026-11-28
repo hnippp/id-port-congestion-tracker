@@ -1,0 +1,7 @@
+gods-eye-view/
+**/node_modules/
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db

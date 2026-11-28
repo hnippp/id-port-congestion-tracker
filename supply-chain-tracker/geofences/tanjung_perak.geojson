@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanjung Perak - Anchorage Zone",
+        "zone_type": "ANCHORAGE",
+        "port_code": "IDSUB"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [112.6700, -7.1300],
+            [112.6950, -7.1300],
+            [112.7050, -7.1680],
+            [112.7550, -7.1740],
+            [112.7550, -7.1865],
+            [112.6700, -7.1865],
+            [112.6700, -7.1300]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanjung Perak - Berth Zone (TPS & Teluk Lamong)",
+        "zone_type": "BERTH",
+        "port_code": "IDSUB"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [112.6600, -7.1880],
+            [112.7480, -7.1880],
+            [112.7480, -7.2150],
+            [112.6600, -7.2150],
+            [112.6600, -7.1880]
+          ]
+        ]
+      }
+    }
+  ]
+}

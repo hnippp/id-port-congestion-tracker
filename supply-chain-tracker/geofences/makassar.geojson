@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Makassar - Anchorage Zone",
+        "zone_type": "ANCHORAGE",
+        "port_code": "IDMAK"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [119.3480, -5.0750],
+            [119.3940, -5.0750],
+            [119.3940, -5.1450],
+            [119.3480, -5.1450],
+            [119.3480, -5.0750]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Makassar - Berth Zone (Soekarno-Hatta & Makassar New Port)",
+        "zone_type": "BERTH",
+        "port_code": "IDMAK"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [119.3980, -5.0850],
+            [119.4250, -5.0850],
+            [119.4250, -5.1350],
+            [119.3980, -5.1350],
+            [119.3980, -5.0850]
+          ]
+        ]
+      }
+    }
+  ]
+}

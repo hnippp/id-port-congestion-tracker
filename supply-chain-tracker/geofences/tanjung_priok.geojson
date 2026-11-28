@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanjung Priok - Anchorage Zone",
+        "zone_type": "ANCHORAGE",
+        "port_code": "IDJKT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.8350, -6.0100],
+            [106.9450, -6.0100],
+            [106.9450, -6.0680],
+            [106.8350, -6.0680],
+            [106.8350, -6.0100]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tanjung Priok - Berth Zone (JICT, Koja & NPCT1 Kalibaru)",
+        "zone_type": "BERTH",
+        "port_code": "IDJKT"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [106.8680, -6.0700],
+            [106.9350, -6.0700],
+            [106.9350, -6.1150],
+            [106.8680, -6.1150],
+            [106.8680, -6.0700]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "tanjung-perak-ais-collector",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Scheduled AISStream.io WebSocket snapshot collector for Tanjung Perak (IDSUB)",
+  "scripts": {
+    "collect": "node collect.mjs",
+    "dry-run": "DRY_RUN=1 node collect.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
